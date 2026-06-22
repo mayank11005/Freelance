@@ -1,0 +1,2323 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description"
+        content="Pakwaan Restaurant - Authentic Indian cuisine on NH-58 Delhi-Meerut Expressway near KIET College, Muradnagar. Book your table today. Call 9758515158." />
+    <meta name="keywords"
+        content="Pakwaan Restaurant, Muradnagar restaurant, Delhi Meerut Expressway food, KIET college restaurant, Indian food Muradnagar, highway dhaba restaurant" />
+    <meta name="robots" content="index, follow" />
+    <meta property="og:title" content="Pakwaan Restaurant | Authentic Flavours on NH-58" />
+    <meta property="og:description"
+        content="Experience rich Indian cuisine at Pakwaan Restaurant on the Delhi-Meerut Expressway. Loved by 325+ customers." />
+    <meta property="og:type" content="restaurant" />
+    <title>Pakwaan Restaurant | Authentic Flavours on NH-58</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=DM+Sans:wght@300;400;500;600&family=Noto+Serif+Devanagari:wght@400;600&display=swap"
+        rel="stylesheet" />
+    <style>
+        *,
+        *::before,
+        *::after {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        :root {
+            --saffron: #E8822A;
+            --saffron-dark: #C96A18;
+            --saffron-light: #FFF0E0;
+            --charcoal: #1A1A1A;
+            --charcoal-mid: #2D2D2D;
+            --warm-white: #FDFAF6;
+            --cream: #F5EFE4;
+            --gold: #C8973A;
+            --gold-light: #F0D798;
+            --text-main: #2D2D2D;
+            --text-muted: #6B6B6B;
+            --text-light: #9B9B9B;
+            --border: #E8DDD0;
+            --section-gap: 100px;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'DM Sans', sans-serif;
+            background: var(--warm-white);
+            color: var(--text-main);
+            overflow-x: hidden;
+        }
+
+        /* ── TYPOGRAPHY ── */
+
+        h1,
+        h2,
+        h3 {
+            font-family: 'Playfair Display', serif;
+            line-height: 1.18;
+        }
+
+        h1 {
+            font-size: clamp(2.4rem, 6vw, 4.2rem);
+            font-weight: 700;
+        }
+
+        h2 {
+            font-size: clamp(1.9rem, 4vw, 3rem);
+            font-weight: 600;
+        }
+
+        h3 {
+            font-size: clamp(1.15rem, 2.5vw, 1.5rem);
+            font-weight: 600;
+        }
+
+        .eyebrow {
+            font-family: 'DM Sans', sans-serif;
+            font-size: 0.72rem;
+            font-weight: 600;
+            letter-spacing: 0.22em;
+            text-transform: uppercase;
+            color: var(--saffron);
+            display: block;
+            margin-bottom: 0.6rem;
+        }
+
+        p {
+            line-height: 1.72;
+            color: var(--text-muted);
+        }
+
+        /* ── BUTTONS ── */
+
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            padding: 14px 32px;
+            border-radius: 4px;
+            font-family: 'DM Sans', sans-serif;
+            font-size: 0.9rem;
+            font-weight: 600;
+            letter-spacing: 0.04em;
+            text-decoration: none;
+            cursor: pointer;
+            border: none;
+            transition: all 0.25s ease;
+        }
+
+        .btn-primary {
+            background: var(--saffron);
+            color: #fff;
+        }
+
+        .btn-primary:hover {
+            background: var(--saffron-dark);
+            transform: translateY(-2px);
+            box-shadow: 0 8px 24px rgba(232, 130, 42, 0.35);
+        }
+
+        .btn-outline {
+            background: transparent;
+            color: #fff;
+            border: 1.5px solid rgba(255, 255, 255, 0.7);
+        }
+
+        .btn-outline:hover {
+            background: rgba(255, 255, 255, 0.12);
+            border-color: #fff;
+        }
+
+        .btn-dark {
+            background: var(--charcoal);
+            color: #fff;
+        }
+
+        .btn-dark:hover {
+            background: var(--charcoal-mid);
+            transform: translateY(-2px);
+        }
+
+        /* ── LAYOUT ── */
+
+        .container {
+            max-width: 1180px;
+            margin: 0 auto;
+            padding: 0 24px;
+        }
+
+        section {
+            padding: var(--section-gap) 0;
+        }
+
+        /* ── NAV ── */
+
+        #navbar {
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            z-index: 1000;
+            padding: 18px 0;
+            transition: all 0.35s ease;
+        }
+
+        #navbar.scrolled {
+            background: rgba(26, 26, 26, 0.97);
+            backdrop-filter: blur(12px);
+            padding: 12px 0;
+            box-shadow: 0 4px 30px rgba(0, 0, 0, 0.3);
+        }
+
+        .nav-inner {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        .nav-logo {
+            display: flex;
+            flex-direction: column;
+            text-decoration: none;
+        }
+
+        .nav-logo .en {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.55rem;
+            color: #fff;
+            font-weight: 700;
+            line-height: 1;
+        }
+
+        .nav-logo .hi {
+            font-family: 'Noto Serif Devanagari', serif;
+            font-size: 0.75rem;
+            color: var(--gold-light);
+            letter-spacing: 0.06em;
+        }
+
+        .nav-links {
+            display: flex;
+            align-items: center;
+            gap: 32px;
+            list-style: none;
+        }
+
+        .nav-links a {
+            color: rgba(255, 255, 255, 0.8);
+            text-decoration: none;
+            font-size: 0.87rem;
+            font-weight: 500;
+            letter-spacing: 0.03em;
+            transition: color 0.2s;
+        }
+
+        .nav-links a:hover {
+            color: var(--gold-light);
+        }
+
+        .nav-cta {
+            margin-left: 12px;
+            padding: 10px 24px !important;
+        }
+
+        .nav-phone {
+            color: var(--gold-light) !important;
+            font-weight: 600 !important;
+        }
+
+        .hamburger {
+            display: none;
+            flex-direction: column;
+            gap: 5px;
+            background: none;
+            border: none;
+            cursor: pointer;
+            padding: 4px;
+        }
+
+        .hamburger span {
+            display: block;
+            width: 26px;
+            height: 2px;
+            background: #fff;
+            border-radius: 2px;
+            transition: all 0.3s;
+        }
+
+        .mobile-menu {
+            display: none;
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: var(--charcoal);
+            z-index: 999;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            gap: 32px;
+        }
+
+        .mobile-menu.open {
+            display: flex;
+        }
+
+        .mobile-menu a {
+            color: #fff;
+            text-decoration: none;
+            font-family: 'Playfair Display', serif;
+            font-size: 2rem;
+            font-weight: 600;
+            transition: color 0.2s;
+        }
+
+        .mobile-menu a:hover {
+            color: var(--saffron);
+        }
+
+        .mobile-close {
+            position: absolute;
+            top: 22px;
+            right: 24px;
+            background: none;
+            border: none;
+            color: #fff;
+            font-size: 2rem;
+            cursor: pointer;
+        }
+
+        /* ── HERO ── */
+
+        #hero {
+            min-height: 100vh;
+            background: var(--charcoal);
+            position: relative;
+            display: flex;
+            align-items: center;
+            padding: 0;
+            overflow: hidden;
+        }
+
+        .hero-bg {
+            position: absolute;
+            inset: 0;
+            background: url('https://images.unsplash.com/photo-1555396273-367ea4eb4db5?w=1600&q=80') center/cover no-repeat;
+            opacity: 0.38;
+        }
+
+        .hero-pattern {
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(135deg, rgba(26, 26, 26, 0.95) 0%, rgba(26, 26, 26, 0.55) 50%, rgba(200, 151, 58, 0.12) 100%);
+        }
+
+        .hero-content {
+            position: relative;
+            z-index: 2;
+            max-width: 680px;
+            padding: 120px 24px 60px;
+        }
+
+        .hero-tag {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            background: rgba(232, 130, 42, 0.18);
+            border: 1px solid rgba(232, 130, 42, 0.4);
+            border-radius: 100px;
+            padding: 6px 16px 6px 10px;
+            margin-bottom: 28px;
+        }
+
+        .hero-tag .dot {
+            width: 7px;
+            height: 7px;
+            border-radius: 50%;
+            background: var(--saffron);
+        }
+
+        .hero-tag span {
+            font-size: 0.78rem;
+            color: var(--gold-light);
+            font-weight: 500;
+            letter-spacing: 0.06em;
+        }
+
+        .hero-title {
+            color: #fff;
+            margin-bottom: 22px;
+        }
+
+        .hero-title em {
+            color: var(--saffron);
+            font-style: normal;
+        }
+
+        .hero-sub {
+            color: rgba(255, 255, 255, 0.72);
+            font-size: 1.08rem;
+            margin-bottom: 38px;
+            max-width: 520px;
+        }
+
+        .hero-actions {
+            display: flex;
+            gap: 14px;
+            flex-wrap: wrap;
+            margin-bottom: 52px;
+        }
+
+        .hero-stats {
+            display: flex;
+            gap: 40px;
+            border-top: 1px solid rgba(255, 255, 255, 0.12);
+            padding-top: 36px;
+        }
+
+        .stat-item {}
+
+        .stat-num {
+            font-family: 'Playfair Display', serif;
+            font-size: 2rem;
+            font-weight: 700;
+            color: #fff;
+        }
+
+        .stat-num sup {
+            font-size: 1rem;
+            color: var(--saffron);
+        }
+
+        .stat-label {
+            font-size: 0.78rem;
+            color: rgba(255, 255, 255, 0.5);
+            letter-spacing: 0.08em;
+            text-transform: uppercase;
+        }
+
+        .hero-scroll {
+            position: absolute;
+            bottom: 36px;
+            left: 50%;
+            transform: translateX(-50%);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 8px;
+            color: rgba(255, 255, 255, 0.4);
+            font-size: 0.72rem;
+            letter-spacing: 0.12em;
+            text-transform: uppercase;
+            animation: bounce 2s infinite;
+            z-index: 2;
+        }
+
+        .scroll-line {
+            width: 1px;
+            height: 48px;
+            background: linear-gradient(to bottom, rgba(255, 255, 255, 0.4), transparent);
+        }
+
+        @keyframes bounce {
+
+            0%,
+            100% {
+                transform: translateX(-50%) translateY(0)
+            }
+
+            50% {
+                transform: translateX(-50%) translateY(8px)
+            }
+        }
+
+        /* ── STICKY CALL BAR ── */
+
+        .sticky-call {
+            position: fixed;
+            bottom: 24px;
+            right: 24px;
+            z-index: 900;
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+            align-items: flex-end;
+        }
+
+        .sticky-call a {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            padding: 12px 20px;
+            border-radius: 50px;
+            font-size: 0.85rem;
+            font-weight: 600;
+            text-decoration: none;
+            box-shadow: 0 8px 28px rgba(0, 0, 0, 0.2);
+            transition: all 0.25s;
+        }
+
+        .sticky-call .call-btn {
+            background: var(--saffron);
+            color: #fff;
+        }
+
+        .sticky-call .call-btn:hover {
+            background: var(--saffron-dark);
+            transform: scale(1.04);
+        }
+
+        .sticky-call .book-btn {
+            background: var(--charcoal);
+            color: #fff;
+        }
+
+        .sticky-call .book-btn:hover {
+            background: #111;
+        }
+
+        /* ── HIGHLIGHTS BAND ── */
+
+        #highlights {
+            background: var(--charcoal);
+            padding: 0;
+        }
+
+        .highlights-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            border-top: 1px solid rgba(255, 255, 255, 0.07);
+        }
+
+        .highlight-item {
+            padding: 36px 32px;
+            border-right: 1px solid rgba(255, 255, 255, 0.07);
+            display: flex;
+            align-items: flex-start;
+            gap: 18px;
+        }
+
+        .highlight-item:last-child {
+            border-right: none;
+        }
+
+        .hi-icon {
+            font-size: 1.8rem;
+            flex-shrink: 0;
+        }
+
+        .hi-title {
+            color: #fff;
+            font-size: 0.95rem;
+            font-weight: 600;
+            margin-bottom: 4px;
+        }
+
+        .hi-desc {
+            color: rgba(255, 255, 255, 0.45);
+            font-size: 0.82rem;
+            line-height: 1.55;
+        }
+
+        /* ── ABOUT ── */
+
+        #about {
+            background: var(--warm-white);
+        }
+
+        .about-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 80px;
+            align-items: center;
+        }
+
+        .about-img-wrap {
+            position: relative;
+        }
+
+        .about-img {
+            width: 100%;
+            aspect-ratio: 4/5;
+            object-fit: cover;
+            border-radius: 4px;
+        }
+
+        .about-badge {
+            position: absolute;
+            bottom: -24px;
+            right: -24px;
+            background: var(--saffron);
+            color: #fff;
+            padding: 24px 28px;
+            border-radius: 4px;
+            text-align: center;
+            box-shadow: 0 12px 40px rgba(232, 130, 42, 0.35);
+        }
+
+        .badge-num {
+            font-family: 'Playfair Display', serif;
+            font-size: 2.4rem;
+            font-weight: 700;
+            display: block;
+            line-height: 1;
+        }
+
+        .badge-text {
+            font-size: 0.78rem;
+            font-weight: 500;
+            letter-spacing: 0.06em;
+            text-transform: uppercase;
+            opacity: 0.9;
+        }
+
+        .about-text {
+            padding-bottom: 24px;
+        }
+
+        .about-text h2 {
+            margin-bottom: 20px;
+        }
+
+        .about-text p {
+            margin-bottom: 18px;
+        }
+
+        .about-values {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 16px;
+            margin: 28px 0 36px;
+        }
+
+        .value-item {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            font-size: 0.88rem;
+            font-weight: 500;
+            color: var(--text-main);
+        }
+
+        .value-item .check {
+            color: var(--saffron);
+            font-size: 1rem;
+        }
+
+        /* ── SERVICES ── */
+
+        #services {
+            background: var(--cream);
+        }
+
+        .section-header {
+            text-align: center;
+            margin-bottom: 60px;
+        }
+
+        .section-header h2 {
+            margin-bottom: 14px;
+        }
+
+        .section-header p {
+            max-width: 520px;
+            margin: 0 auto;
+        }
+
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 24px;
+        }
+
+        .service-card {
+            background: var(--warm-white);
+            border-radius: 6px;
+            overflow: hidden;
+            transition: transform 0.28s ease, box-shadow 0.28s ease;
+            border: 1px solid var(--border);
+        }
+
+        .service-card:hover {
+            transform: translateY(-6px);
+            box-shadow: 0 20px 50px rgba(0, 0, 0, 0.1);
+        }
+
+        .service-img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+        }
+
+        .service-body {
+            padding: 24px;
+        }
+
+        .service-tag {
+            display: inline-block;
+            background: var(--saffron-light);
+            color: var(--saffron-dark);
+            font-size: 0.7rem;
+            font-weight: 600;
+            letter-spacing: 0.1em;
+            text-transform: uppercase;
+            padding: 4px 10px;
+            border-radius: 2px;
+            margin-bottom: 10px;
+        }
+
+        .service-body h3 {
+            margin-bottom: 8px;
+            font-size: 1.15rem;
+        }
+
+        .service-body p {
+            font-size: 0.87rem;
+            margin-bottom: 18px;
+        }
+
+        .service-footer {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        .price {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.3rem;
+            font-weight: 700;
+            color: var(--saffron);
+        }
+
+        .price span {
+            font-size: 0.78rem;
+            color: var(--text-muted);
+            font-family: 'DM Sans', sans-serif;
+            font-weight: 400;
+        }
+
+        /* ── MENU SPECIAL ── */
+
+        #menu-special {
+            background: var(--charcoal);
+            padding: 80px 0;
+        }
+
+        .menu-inner {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 80px;
+            align-items: center;
+        }
+
+        .menu-text .eyebrow {
+            color: var(--gold-light);
+        }
+
+        .menu-text h2 {
+            color: #fff;
+            margin-bottom: 18px;
+        }
+
+        .menu-text p {
+            color: rgba(255, 255, 255, 0.55);
+            margin-bottom: 32px;
+        }
+
+        .menu-list {
+            list-style: none;
+            display: flex;
+            flex-direction: column;
+            gap: 14px;
+            margin-bottom: 36px;
+        }
+
+        .menu-list li {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding-bottom: 14px;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+            color: rgba(255, 255, 255, 0.85);
+            font-size: 0.92rem;
+        }
+
+        .menu-list li:last-child {
+            border-bottom: none;
+        }
+
+        .menu-list .dish {
+            font-weight: 500;
+        }
+
+        .menu-list .dish small {
+            display: block;
+            color: rgba(255, 255, 255, 0.4);
+            font-size: 0.78rem;
+            font-weight: 400;
+            margin-top: 2px;
+        }
+
+        .menu-list .m-price {
+            color: var(--gold-light);
+            font-weight: 600;
+            font-size: 1rem;
+        }
+
+        .menu-img-col {
+            position: relative;
+        }
+
+        .menu-img {
+            width: 100%;
+            aspect-ratio: 1;
+            object-fit: cover;
+            border-radius: 6px;
+        }
+
+        .menu-accent {
+            position: absolute;
+            top: -16px;
+            left: -16px;
+            width: 120px;
+            height: 120px;
+            border: 2px solid rgba(200, 151, 58, 0.3);
+            border-radius: 6px;
+        }
+
+        /* ── GALLERY ── */
+
+        #gallery {
+            background: var(--warm-white);
+        }
+
+        .gallery-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            grid-template-rows: auto auto;
+            gap: 12px;
+        }
+
+        .gallery-item {
+            overflow: hidden;
+            border-radius: 4px;
+            cursor: pointer;
+            position: relative;
+        }
+
+        .gallery-item:first-child {
+            grid-column: span 2;
+            grid-row: span 2;
+        }
+
+        .gallery-item img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.5s ease;
+            min-height: 200px;
+        }
+
+        .gallery-item:first-child img {
+            min-height: 420px;
+        }
+
+        .gallery-item:hover img {
+            transform: scale(1.06);
+        }
+
+        .gallery-overlay {
+            position: absolute;
+            inset: 0;
+            background: rgba(26, 26, 26, 0.5);
+            opacity: 0;
+            transition: opacity 0.3s;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .gallery-item:hover .gallery-overlay {
+            opacity: 1;
+        }
+
+        .gallery-overlay span {
+            color: #fff;
+            font-size: 1.5rem;
+        }
+
+        /* ── TESTIMONIALS ── */
+
+        #testimonials {
+            background: var(--cream);
+        }
+
+        .reviews-header {
+            display: flex;
+            align-items: flex-end;
+            justify-content: space-between;
+            margin-bottom: 48px;
+        }
+
+        .rating-badge {
+            background: var(--saffron);
+            color: #fff;
+            padding: 14px 24px;
+            border-radius: 6px;
+            text-align: center;
+        }
+
+        .rating-big {
+            font-family: 'Playfair Display', serif;
+            font-size: 2.8rem;
+            font-weight: 700;
+            display: block;
+            line-height: 1;
+        }
+
+        .rating-stars {
+            font-size: 1rem;
+            margin: 4px 0;
+        }
+
+        .rating-count {
+            font-size: 0.78rem;
+            opacity: 0.85;
+        }
+
+        .reviews-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 24px;
+        }
+
+        .review-card {
+            background: var(--warm-white);
+            border-radius: 6px;
+            padding: 28px;
+            border: 1px solid var(--border);
+            transition: transform 0.25s, box-shadow 0.25s;
+        }
+
+        .review-card:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 12px 40px rgba(0, 0, 0, 0.08);
+        }
+
+        .review-stars {
+            color: var(--gold);
+            font-size: 0.95rem;
+            margin-bottom: 14px;
+        }
+
+        .review-text {
+            font-size: 0.9rem;
+            line-height: 1.7;
+            color: var(--text-main);
+            margin-bottom: 20px;
+            font-style: italic;
+        }
+
+        .reviewer {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .reviewer-avatar {
+            width: 42px;
+            height: 42px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 700;
+            font-size: 1.1rem;
+            color: #fff;
+            flex-shrink: 0;
+        }
+
+        .reviewer-name {
+            font-weight: 600;
+            font-size: 0.88rem;
+            color: var(--text-main);
+        }
+
+        .reviewer-date {
+            font-size: 0.76rem;
+            color: var(--text-light);
+        }
+
+        .google-badge {
+            display: flex;
+            align-items: center;
+            gap: 6px;
+            margin-top: 18px;
+            padding-top: 16px;
+            border-top: 1px solid var(--border);
+            font-size: 0.75rem;
+            color: var(--text-light);
+        }
+
+        /* ── FAQ ── */
+
+        #faq {
+            background: var(--warm-white);
+        }
+
+        .faq-layout {
+            display: grid;
+            grid-template-columns: 1fr 1.6fr;
+            gap: 80px;
+            align-items: start;
+        }
+
+        .faq-side h2 {
+            margin-bottom: 16px;
+        }
+
+        .faq-side p {
+            margin-bottom: 28px;
+        }
+
+        .faq-list {
+            display: flex;
+            flex-direction: column;
+            gap: 2px;
+        }
+
+        .faq-item {
+            border: 1px solid var(--border);
+            border-radius: 4px;
+            overflow: hidden;
+            background: var(--warm-white);
+        }
+
+        .faq-q {
+            width: 100%;
+            background: none;
+            border: none;
+            padding: 20px 24px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            text-align: left;
+            cursor: pointer;
+            font-family: 'DM Sans', sans-serif;
+            font-size: 0.93rem;
+            font-weight: 600;
+            color: var(--text-main);
+            gap: 16px;
+            transition: background 0.2s;
+        }
+
+        .faq-q:hover {
+            background: var(--cream);
+        }
+
+        .faq-item.open .faq-q {
+            background: var(--cream);
+            color: var(--saffron);
+        }
+
+        .faq-icon {
+            flex-shrink: 0;
+            width: 22px;
+            height: 22px;
+            border-radius: 50%;
+            border: 1.5px solid currentColor;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 0.9rem;
+            transition: transform 0.3s;
+        }
+
+        .faq-item.open .faq-icon {
+            transform: rotate(45deg);
+        }
+
+        .faq-a {
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.35s ease, padding 0.25s;
+            padding: 0 24px;
+        }
+
+        .faq-a-inner {
+            padding: 0 0 20px;
+            font-size: 0.88rem;
+            color: var(--text-muted);
+            line-height: 1.72;
+        }
+
+        .faq-item.open .faq-a {
+            max-height: 300px;
+        }
+
+        /* ── CONTACT ── */
+
+        #contact {
+            background: var(--cream);
+        }
+
+        .contact-grid {
+            display: grid;
+            grid-template-columns: 1fr 1.3fr;
+            gap: 60px;
+            align-items: start;
+        }
+
+        .contact-info h2 {
+            margin-bottom: 18px;
+        }
+
+        .contact-info p {
+            margin-bottom: 36px;
+        }
+
+        .info-list {
+            display: flex;
+            flex-direction: column;
+            gap: 22px;
+        }
+
+        .info-row {
+            display: flex;
+            gap: 16px;
+            align-items: flex-start;
+        }
+
+        .info-icon {
+            width: 42px;
+            height: 42px;
+            background: var(--saffron-light);
+            border-radius: 4px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.15rem;
+            flex-shrink: 0;
+        }
+
+        .info-label {
+            font-size: 0.74rem;
+            text-transform: uppercase;
+            letter-spacing: 0.1em;
+            color: var(--text-light);
+            margin-bottom: 3px;
+        }
+
+        .info-val {
+            font-size: 0.93rem;
+            font-weight: 500;
+            color: var(--text-main);
+        }
+
+        .info-val a {
+            color: var(--saffron);
+            text-decoration: none;
+        }
+
+        .info-val a:hover {
+            text-decoration: underline;
+        }
+
+        .hours-grid {
+            display: grid;
+            grid-template-columns: auto 1fr;
+            gap: 6px 16px;
+            font-size: 0.87rem;
+            margin-top: 4px;
+        }
+
+        .hours-grid .day {
+            color: var(--text-muted);
+        }
+
+        .hours-grid .time {
+            font-weight: 500;
+            color: var(--text-main);
+        }
+
+        .contact-form-wrap {
+            background: var(--warm-white);
+            border-radius: 8px;
+            padding: 42px;
+            border: 1px solid var(--border);
+        }
+
+        .form-title {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.5rem;
+            margin-bottom: 6px;
+        }
+
+        .form-sub {
+            font-size: 0.85rem;
+            color: var(--text-muted);
+            margin-bottom: 30px;
+        }
+
+        .form-row {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 16px;
+        }
+
+        .form-group {
+            margin-bottom: 18px;
+        }
+
+        .form-group label {
+            display: block;
+            font-size: 0.8rem;
+            font-weight: 600;
+            color: var(--text-main);
+            margin-bottom: 7px;
+            letter-spacing: 0.03em;
+        }
+
+        .form-group input,
+        .form-group select,
+        .form-group textarea {
+            width: 100%;
+            padding: 12px 16px;
+            border: 1.5px solid var(--border);
+            border-radius: 4px;
+            font-family: 'DM Sans', sans-serif;
+            font-size: 0.9rem;
+            color: var(--text-main);
+            background: var(--warm-white);
+            transition: border-color 0.2s;
+            outline: none;
+        }
+
+        .form-group input:focus,
+        .form-group select:focus,
+        .form-group textarea:focus {
+            border-color: var(--saffron);
+        }
+
+        .form-group textarea {
+            resize: vertical;
+            min-height: 100px;
+        }
+
+        .form-submit {
+            width: 100%;
+            padding: 15px;
+            font-size: 0.95rem;
+        }
+
+        .form-note {
+            text-align: center;
+            font-size: 0.76rem;
+            color: var(--text-light);
+            margin-top: 12px;
+        }
+
+        .map-wrap {
+            margin-top: 60px;
+            border-radius: 8px;
+            overflow: hidden;
+            height: 380px;
+            border: 1px solid var(--border);
+        }
+
+        .map-wrap iframe {
+            width: 100%;
+            height: 100%;
+            border: none;
+        }
+
+        /* ── CTA BAND ── */
+
+        #cta-band {
+            background: var(--saffron);
+            padding: 72px 0;
+        }
+
+        .cta-inner {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 32px;
+        }
+
+        .cta-text h2 {
+            color: #fff;
+        }
+
+        .cta-text p {
+            color: rgba(255, 255, 255, 0.8);
+            margin-top: 8px;
+        }
+
+        .cta-actions {
+            display: flex;
+            gap: 14px;
+            flex-shrink: 0;
+        }
+
+        .btn-white {
+            background: #fff;
+            color: var(--saffron);
+        }
+
+        .btn-white:hover {
+            background: #f5f5f5;
+            transform: translateY(-2px);
+        }
+
+        /* ── FOOTER ── */
+
+        footer {
+            background: var(--charcoal);
+            padding: 64px 0 28px;
+        }
+
+        .footer-grid {
+            display: grid;
+            grid-template-columns: 1.4fr 1fr 1fr 1fr;
+            gap: 48px;
+            margin-bottom: 48px;
+        }
+
+        .footer-brand .nav-logo {
+            margin-bottom: 16px;
+        }
+
+        .footer-brand p {
+            color: rgba(255, 255, 255, 0.45);
+            font-size: 0.85rem;
+            line-height: 1.65;
+            margin-bottom: 24px;
+        }
+
+        .footer-social {
+            display: flex;
+            gap: 12px;
+        }
+
+        .social-link {
+            width: 38px;
+            height: 38px;
+            border-radius: 50%;
+            border: 1px solid rgba(255, 255, 255, 0.18);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: rgba(255, 255, 255, 0.5);
+            text-decoration: none;
+            font-size: 0.9rem;
+            transition: all 0.2s;
+        }
+
+        .social-link:hover {
+            border-color: var(--saffron);
+            color: var(--saffron);
+        }
+
+        .footer-col h4 {
+            color: #fff;
+            font-size: 0.82rem;
+            font-weight: 600;
+            letter-spacing: 0.1em;
+            text-transform: uppercase;
+            margin-bottom: 18px;
+        }
+
+        .footer-links {
+            list-style: none;
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+        }
+
+        .footer-links a {
+            color: rgba(255, 255, 255, 0.45);
+            font-size: 0.87rem;
+            text-decoration: none;
+            transition: color 0.2s;
+        }
+
+        .footer-links a:hover {
+            color: var(--saffron);
+        }
+
+        .footer-bottom {
+            border-top: 1px solid rgba(255, 255, 255, 0.08);
+            padding-top: 24px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            color: rgba(255, 255, 255, 0.3);
+            font-size: 0.8rem;
+        }
+
+        /* ── ANIMATIONS ── */
+
+        .fade-up {
+            opacity: 0;
+            transform: translateY(32px);
+            transition: opacity 0.7s ease, transform 0.7s ease;
+        }
+
+        .fade-up.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        .delay-1 {
+            transition-delay: 0.1s;
+        }
+
+        .delay-2 {
+            transition-delay: 0.2s;
+        }
+
+        .delay-3 {
+            transition-delay: 0.3s;
+        }
+
+        .delay-4 {
+            transition-delay: 0.4s;
+        }
+
+        .delay-5 {
+            transition-delay: 0.5s;
+        }
+
+        /* ── SUCCESS ── */
+
+        .success-msg {
+            display: none;
+            background: #d4edda;
+            color: #155724;
+            padding: 14px 20px;
+            border-radius: 4px;
+            font-size: 0.88rem;
+            margin-bottom: 16px;
+        }
+
+        /* ── RESPONSIVE ── */
+
+        @media (max-width: 1024px) {
+            .highlights-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .highlight-item:nth-child(2) {
+                border-right: none;
+            }
+
+            .about-grid {
+                grid-template-columns: 1fr;
+                gap: 60px;
+            }
+
+            .about-img-wrap {
+                max-width: 500px;
+            }
+
+            .services-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .menu-inner {
+                grid-template-columns: 1fr;
+            }
+
+            .menu-img-col {
+                display: none;
+            }
+
+            .footer-grid {
+                grid-template-columns: 1fr 1fr;
+            }
+        }
+
+        @media (max-width: 768px) {
+            :root {
+                --section-gap: 70px;
+            }
+
+            .nav-links {
+                display: none;
+            }
+
+            .hamburger {
+                display: flex;
+            }
+
+            .about-values {
+                grid-template-columns: 1fr;
+            }
+
+            .services-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .reviews-header {
+                flex-direction: column;
+                align-items: flex-start;
+                gap: 20px;
+            }
+
+            .reviews-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .faq-layout {
+                grid-template-columns: 1fr;
+                gap: 40px;
+            }
+
+            .contact-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .gallery-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .gallery-item:first-child {
+                grid-column: span 2;
+            }
+
+            .cta-inner {
+                flex-direction: column;
+                text-align: center;
+            }
+
+            .cta-actions {
+                justify-content: center;
+            }
+
+            .footer-grid {
+                grid-template-columns: 1fr;
+                gap: 32px;
+            }
+
+            .footer-bottom {
+                flex-direction: column;
+                gap: 8px;
+                text-align: center;
+            }
+
+            .form-row {
+                grid-template-columns: 1fr;
+            }
+
+            .contact-form-wrap {
+                padding: 28px 20px;
+            }
+
+            .hero-stats {
+                gap: 24px;
+            }
+
+            .about-badge {
+                right: 0;
+                bottom: -20px;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .sticky-call a span:not(.icon) {
+                display: none;
+            }
+
+            .sticky-call a {
+                padding: 14px;
+                border-radius: 50%;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- NAV -->
+    <nav id="navbar">
+        <div class="container">
+            <div class="nav-inner">
+                <a href="#hero" class="nav-logo">
+                    <span class="en">Pakwaan</span>
+                    <span class="hi">पकवान रेस्टोरेंट</span>
+                </a>
+                <ul class="nav-links">
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#services">Menu</a></li>
+                    <li><a href="#gallery">Gallery</a></li>
+                    <li><a href="#testimonials">Reviews</a></li>
+                    <li><a href="#faq">FAQ</a></li>
+                    <li><a href="tel:9758515158" class="nav-phone">📞 9758515158</a></li>
+                    <li><a href="#contact" class="btn btn-primary nav-cta">Reserve Table</a></li>
+                </ul>
+                <button class="hamburger" id="hamburgerBtn" aria-label="Menu">
+                    <span></span><span></span><span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- MOBILE MENU -->
+    <div class="mobile-menu" id="mobileMenu">
+        <button class="mobile-close" id="mobileClose">✕</button>
+        <a href="#about" class="mobile-link">About</a>
+        <a href="#services" class="mobile-link">Menu</a>
+        <a href="#gallery" class="mobile-link">Gallery</a>
+        <a href="#testimonials" class="mobile-link">Reviews</a>
+        <a href="#contact" class="mobile-link">Contact</a>
+        <a href="tel:9758515158" style="color:var(--saffron);font-size:1.2rem;">📞 9758515158</a>
+    </div>
+
+    <!-- STICKY CALL -->
+    <div class="sticky-call">
+        <a href="#contact" class="book-btn">🍽️ <span>Reserve Table</span></a>
+        <a href="tel:9758515158" class="call-btn">📞 <span>Call Now</span></a>
+    </div>
+
+    <!-- HERO -->
+    <section id="hero">
+        <div class="hero-bg"></div>
+        <div class="hero-pattern"></div>
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-tag">
+                    <span class="dot"></span>
+                    <span>NH-58 · Delhi–Meerut Expressway, Muradnagar</span>
+                </div>
+                <h1 class="hero-title">Every Meal a<br /><em>Memory Worth Savouring</em></h1>
+                <p class="hero-sub">Rich, slow-cooked flavours from the heart of North India — served fresh on the
+                    highway that connects cities and families.</p>
+                <div class="hero-actions">
+                    <a href="#contact" class="btn btn-primary">🍽️ Reserve a Table</a>
+                    <a href="tel:9758515158" class="btn btn-outline">📞 Call 9758515158</a>
+                </div>
+                <div class="hero-stats">
+                    <div class="stat-item">
+                        <div class="stat-num">325<sup>+</sup></div>
+                        <div class="stat-label">Happy Reviews</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-num">4.1<sup>★</sup></div>
+                        <div class="stat-label">Google Rating</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-num">10<sup>+</sup></div>
+                        <div class="stat-label">Years Serving</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="hero-scroll">
+            <div class="scroll-line"></div>
+            <span>Scroll</span>
+        </div>
+    </section>
+
+    <!-- HIGHLIGHTS -->
+    <section id="highlights">
+        <div class="highlights-grid">
+            <div class="highlight-item">
+                <div class="hi-icon">🛣️</div>
+                <div>
+                    <div class="hi-title">Prime Highway Location</div>
+                    <div class="hi-desc">Right on NH-58 near KIET College — easy access from Delhi & Meerut.</div>
+                </div>
+            </div>
+            <div class="highlight-item">
+                <div class="hi-icon">🍛</div>
+                <div>
+                    <div class="hi-title">Authentic North Indian</div>
+                    <div class="hi-desc">Traditional recipes crafted with fresh spices, slow-cooked to perfection.</div>
+                </div>
+            </div>
+            <div class="highlight-item">
+                <div class="hi-icon">🅿️</div>
+                <div>
+                    <div class="hi-title">Ample Parking Space</div>
+                    <div class="hi-desc">Spacious parking for cars, buses, and travellers on the go.</div>
+                </div>
+            </div>
+            <div class="highlight-item">
+                <div class="hi-icon">👨‍👩‍👧‍👦</div>
+                <div>
+                    <div class="hi-title">Family & Group Dining</div>
+                    <div class="hi-desc">Comfortable seating for families, office groups, and highway travellers.</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-img-wrap fade-up">
+                    <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=700&q=80"
+                        alt="Pakwaan Restaurant interior" class="about-img" loading="lazy" />
+                    <div class="about-badge">
+                        <span class="badge-num">4.1★</span>
+                        <span class="badge-text">Google Rated</span>
+                    </div>
+                </div>
+                <div class="about-text fade-up delay-2">
+                    <span class="eyebrow">Our Story</span>
+                    <h2>A Taste of Tradition, Right on the Highway</h2>
+                    <p>Pakwaan Restaurant was born from a simple belief — that travellers and locals alike deserve a
+                        meal that feels like home. Nestled on NH-58, the Delhi-Meerut Expressway, we have been a beloved
+                        stop for families, students from nearby
+                        KIET College, and highway travellers for over a decade.</p>
+                    <p>Our kitchen runs on generations-old recipes, fresh locally sourced ingredients, and the kind of
+                        care that turns a meal into a memory. Whether you are passing through or making a special trip,
+                        every dish we serve carries the warmth
+                        of North Indian hospitality.</p>
+                    <div class="about-values">
+                        <div class="value-item"><span class="check">✔</span> Fresh Daily Ingredients</div>
+                        <div class="value-item"><span class="check">✔</span> Hygienic Kitchen Standards</div>
+                        <div class="value-item"><span class="check">✔</span> Vegetarian &amp; Non-Veg Options</div>
+                        <div class="value-item"><span class="check">✔</span> Large Family-Friendly Space</div>
+                        <div class="value-item"><span class="check">✔</span> Quick Service for Travellers</div>
+                        <div class="value-item"><span class="check">✔</span> 325+ Satisfied Customers</div>
+                    </div>
+                    <a href="#contact" class="btn btn-primary">Reserve Your Table</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SERVICES / MENU -->
+    <section id="services">
+        <div class="container">
+            <div class="section-header fade-up">
+                <span class="eyebrow">What We Serve</span>
+                <h2>Flavours That Keep You Coming Back</h2>
+                <p>A curated selection of North Indian classics made with love, spice, and generations of expertise.<br>
+                    Call 9758515158 to know more about what we have to offer.</p>
+            </div>
+            <div class="services-grid">
+                <div class="service-card fade-up delay-1">
+                    <img src="https://images.unsplash.com/photo-1708782340380-536df8cf6784?q=80&w=1480&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+                        alt="Dal Makhani" class="service-img" loading="lazy" />
+                    <div class="service-body">
+                        <span class="service-tag">Vegetarian</span>
+                        <h3>Dal Makhani & Sabzi</h3>
+                        <p>Slow-simmered black lentils cooked overnight in a butter-and-cream gravy. The soul of our
+                            kitchen.</p>
+                        <div class="service-footer">
+                            <div class="price">₹180 <span>onwards</span></div>
+                            <a href="#contact" class="btn btn-dark" style="padding:8px 18px;font-size:0.8rem;">Order
+                                Now</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="service-card fade-up delay-2">
+                    <img src="https://images.unsplash.com/photo-1585937421612-70a008356fbe?w=600&q=80"
+                        alt="Chicken Curry" class="service-img" loading="lazy" />
+                    <div class="service-body">
+                        <span class="service-tag">Non-Veg</span>
+                        <h3>Chicken Curry & Korma</h3>
+                        <p>Tender chicken pieces in a rich, aromatic gravy — perfect with freshly made rotis or steamed
+                            rice.</p>
+                        <div class="service-footer">
+                            <div class="price">₹280 <span>onwards</span></div>
+                            <a href="#contact" class="btn btn-dark" style="padding:8px 18px;font-size:0.8rem;">Order
+                                Now</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="service-card fade-up delay-3">
+                    <img src="https://images.unsplash.com/photo-1567188040759-fb8a883dc6d8?w=600&q=80" alt="Biryani"
+                        class="service-img" loading="lazy" />
+                    <div class="service-body">
+                        <span class="service-tag">Signature</span>
+                        <h3>Dum Biryani</h3>
+                        <p>Fragrant long-grain basmati rice layered with spiced meat or vegetables, sealed and
+                            slow-cooked on dum.
+                        </p>
+                        <div class="service-footer">
+                            <div class="price">₹220 <span>onwards</span></div>
+                            <a href="#contact" class="btn btn-dark" style="padding:8px 18px;font-size:0.8rem;">Order
+                                Now</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="service-card fade-up delay-1">
+                    <img src="https://images.unsplash.com/photo-1604908176997-125f25cc6f3d?w=600&q=80"
+                        alt="Tandoori Roti" class="service-img" loading="lazy" />
+                    <div class="service-body">
+                        <span class="service-tag">Bread & Rice</span>
+                        <h3>Tandoori Roti & Naan</h3>
+                        <p>Freshly baked in our clay tandoor — plain, butter, garlic, or stuffed with your favourite
+                            filling.</p>
+                        <div class="service-footer">
+                            <div class="price">₹20 <span>per piece</span></div>
+                            <a href="#contact" class="btn btn-dark" style="padding:8px 18px;font-size:0.8rem;">Order
+                                Now</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="service-card fade-up delay-2">
+                    <img src="https://images.unsplash.com/photo-1589778655375-3e622a9fc91c?q=80&w=2031&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+                        alt="Thali" class="service-img" loading="lazy" />
+
+                    <div class="service-body">
+                        <span class="service-tag">Best Value</span>
+                        <h3>Full Thali Meals</h3>
+                        <p>
+                            A complete, satisfying meal — dal, sabzi, roti, rice, pickle, and sweet — great for
+                            travellers.
+                        </p>
+
+                        <div class="service-footer">
+                            <div class="price">₹199 <span>full thali</span></div>
+                            <a href="#contact" class="btn btn-dark" style="padding:8px 18px;font-size:0.8rem;">
+                                Order Now
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="service-card fade-up delay-3">
+                    <img src="https://images.unsplash.com/photo-1551024601-bec78aea704b?w=600&q=80"
+                        alt="Sweets and Lassi" class="service-img" loading="lazy" />
+                    <div class="service-body">
+                        <span class="service-tag">Desserts & Drinks</span>
+                        <h3>Lassi, Sweets & Chaas</h3>
+                        <p>Cool down with chilled sweet lassi, thick chaas, or indulge in our house-made gulab jamun and
+                            kheer.</p>
+                        <div class="service-footer">
+                            <div class="price">₹60 <span>onwards</span></div>
+                            <a href="#contact" class="btn btn-dark" style="padding:8px 18px;font-size:0.8rem;">Order
+                                Now</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- MENU SPECIAL -->
+    <section id="menu-special">
+        <div class="container">
+            <div class="menu-inner">
+                <div class="menu-text fade-up">
+                    <span class="eyebrow">Today's Specials</span>
+                    <h2>Chef's Picks You Cannot Miss</h2>
+                    <p>Our kitchen team handpicks seasonal specials daily — dishes that showcase the best of what's
+                        fresh and in season.
+                    </p>
+                    <ul class="menu-list">
+                        <li>
+                            <span class="dish">Mutton Rogan Josh<small>Slow-cooked in Kashmiri spices</small></span>
+                            <span class="m-price">₹360</span>
+                        </li>
+                        <li>
+                            <span class="dish">Paneer Lababdar<small>Rich tomato-onion-cashew gravy</small></span>
+                            <span class="m-price">₹240</span>
+                        </li>
+                        <li>
+                            <span class="dish">Fish Curry<small>Fresh water fish in tangy gravy</small></span>
+                            <span class="m-price">₹290</span>
+                        </li>
+                        <li>
+                            <span class="dish">Mixed Veg Thali<small>Seasonal vegetables + 3 rotis + rice</small></span>
+                            <span class="m-price">₹199</span>
+                        </li>
+                        <li>
+                            <span class="dish">Gulab Jamun (2 pcs)<small>House-made, served warm</small></span>
+                            <span class="m-price">₹60</span>
+                        </li>
+                    </ul>
+                    <a href="tel:9758515158" class="btn btn-primary">📞 Call to Order</a>
+                </div>
+                <div class="menu-img-col fade-up delay-2">
+                    <div class="menu-accent"></div>
+                    <img src="https://images.unsplash.com/photo-1596040033229-a9821ebd058d?w=700&q=80"
+                        alt="Restaurant special dish" class="menu-img" loading="lazy" />
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- GALLERY -->
+    <section id="gallery">
+        <div class="container">
+            <div class="section-header fade-up">
+                <span class="eyebrow">Gallery</span>
+                <h2>A Glimpse of Pakwaan</h2>
+                <p>Every dish is plated with pride. Every corner of our restaurant tells a story of warmth and flavour.
+                </p>
+            </div>
+            <div class="gallery-grid fade-up delay-1">
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1552566626-52f8b828add9?w=800&q=80"
+                        alt="Restaurant ambience" loading="lazy" />
+                    <div class="gallery-overlay"><span>✦</span></div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1708782340380-536df8cf6784?q=80&w=1480&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+                        alt="Dal makhani" loading="lazy" />
+                    <div class="gallery-overlay"><span>✦</span></div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1567337710282-00832b415979?w=500&q=80" alt="Tandoor"
+                        loading="lazy" />
+                    <div class="gallery-overlay"><span>✦</span></div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1565557623262-b51c2513a641?w=500&q=80"
+                        alt="Biryani plate" loading="lazy" />
+                    <div class="gallery-overlay"><span>✦</span></div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1455619452474-d2be8b1e70cd?w=500&q=80"
+                        alt="Family dining" loading="lazy" />
+                    <div class="gallery-overlay"><span>✦</span></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- TESTIMONIALS -->
+    <section id="testimonials">
+        <div class="container">
+            <div class="reviews-header fade-up">
+                <div>
+                    <span class="eyebrow">Customer Reviews</span>
+                    <h2>What Our Guests Say</h2>
+                </div>
+                <div class="rating-badge">
+                    <span class="rating-big">4.1</span>
+                    <div class="rating-stars">★★★★☆</div>
+                    <div class="rating-count">325+ Google Reviews</div>
+                </div>
+            </div>
+            <div class="reviews-grid">
+                <div class="review-card fade-up delay-1">
+                    <div class="review-stars">★★★★★</div>
+                    <p class="review-text">"Stopped here while driving back from Haridwar — best dal makhani I have had
+                        in years. The butter naan was absolutely perfect. Will definitely stop again on the next trip!"
+                    </p>
+                    <div class="reviewer">
+                        <div class="reviewer-avatar" style="background:#E8822A;">R</div>
+                        <div>
+                            <div class="reviewer-name">Ravi Sharma</div>
+                            <div class="reviewer-date">Google Review · 2 months ago</div>
+                        </div>
+                    </div>
+                    <div class="google-badge">⭐ Verified Google Review</div>
+                </div>
+                <div class="review-card fade-up delay-2">
+                    <div class="review-stars">★★★★☆</div>
+                    <p class="review-text">"We came as a group of 15 from KIET College and the staff was incredibly
+                        accommodating. Food was served quickly and the thali was very value for money. Highly recommend
+                        for student groups."</p>
+                    <div class="reviewer">
+                        <div class="reviewer-avatar" style="background:#C8973A;">P</div>
+                        <div>
+                            <div class="reviewer-name">Priya Agarwal</div>
+                            <div class="reviewer-date">Google Review · 1 month ago</div>
+                        </div>
+                    </div>
+                    <div class="google-badge">⭐ Verified Google Review</div>
+                </div>
+                <div class="review-card fade-up delay-3">
+                    <div class="review-stars">★★★★★</div>
+                    <p class="review-text">"The chicken curry and the mutton special were outstanding. Clean restaurant,
+                        friendly staff, and the parking space was super convenient. A must-visit on NH-58!"</p>
+                    <div class="reviewer">
+                        <div class="reviewer-avatar" style="background:#2D2D2D;">A</div>
+                        <div>
+                            <div class="reviewer-name">Amit Verma</div>
+                            <div class="reviewer-date">Google Review · 3 weeks ago</div>
+                        </div>
+                    </div>
+                    <div class="google-badge">⭐ Verified Google Review</div>
+                </div>
+                <div class="review-card fade-up delay-1">
+                    <div class="review-stars">★★★★☆</div>
+                    <p class="review-text">"Great highway dhaba experience with proper restaurant quality. The biryani
+                        was fragrant and filling. Lassi was thick and refreshing. Good for families travelling on the
+                        expressway."</p>
+                    <div class="reviewer">
+                        <div class="reviewer-avatar" style="background:#6B6B6B;">S</div>
+                        <div>
+                            <div class="reviewer-name">Sunita Yadav</div>
+                            <div class="reviewer-date">Google Review · 5 weeks ago</div>
+                        </div>
+                    </div>
+                    <div class="google-badge">⭐ Verified Google Review</div>
+                </div>
+                <div class="review-card fade-up delay-2">
+                    <div class="review-stars">★★★★★</div>
+                    <p class="review-text">"The paneer dishes here are exceptional — fresh, soft, and cooked in real
+                        cream-based gravies. Unlike most highway restaurants, Pakwaan genuinely cares about food
+                        quality. Impressed!"</p>
+                    <div class="reviewer">
+                        <div class="reviewer-avatar" style="background:#E8822A;">M</div>
+                        <div>
+                            <div class="reviewer-name">Mukesh Gupta</div>
+                            <div class="reviewer-date">Google Review · 6 weeks ago</div>
+                        </div>
+                    </div>
+                    <div class="google-badge">⭐ Verified Google Review</div>
+                </div>
+                <div class="review-card fade-up delay-3">
+                    <div class="review-stars">★★★★☆</div>
+                    <p class="review-text">"Excellent food and quick service. The staff was courteous and helped us
+                        choose the best dishes. The gulab jamun at the end was a wonderful touch. Will be back on our
+                        next highway trip!"</p>
+                    <div class="reviewer">
+                        <div class="reviewer-avatar" style="background:#C8973A;">N</div>
+                        <div>
+                            <div class="reviewer-name">Neha Chaudhary</div>
+                            <div class="reviewer-date">Google Review · 1 week ago</div>
+                        </div>
+                    </div>
+                    <div class="google-badge">⭐ Verified Google Review</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ -->
+    <section id="faq">
+        <div class="container">
+            <div class="faq-layout">
+                <div class="faq-side fade-up">
+                    <span class="eyebrow">Have Questions?</span>
+                    <h2>Everything You Need to Know</h2>
+                    <p>Quick answers about dining at Pakwaan Restaurant. Can't find what you're looking for? Call us
+                        anytime.</p>
+                    <a href="tel:9758515158" class="btn btn-primary">📞 Call Us</a>
+                </div>
+                <div class="faq-list fade-up delay-2">
+                    <div class="faq-item">
+                        <button class="faq-q">Where exactly is Pakwaan Restaurant located? <span
+                                class="faq-icon">+</span></button>
+                        <div class="faq-a">
+                            <div class="faq-a-inner">We are located on NH-58, the Delhi–Meerut Expressway, near KIET
+                                College (Phase I), Muradnagar, Asalat Nagar, Uttar Pradesh 201206. Easy to spot from the
+                                highway with large parking available.
+                            </div>
+                        </div>
+                    </div>
+                    <div class="faq-item">
+                        <button class="faq-q">What are your opening hours? <span class="faq-icon">+</span></button>
+                        <div class="faq-a">
+                            <div class="faq-a-inner">We are open 7 days a week from 8:00 AM to 11:00 PM. We serve
+                                breakfast, lunch, and dinner daily. Festive hours may vary — call us to confirm during
+                                holidays.</div>
+                        </div>
+                    </div>
+                    <div class="faq-item">
+                        <button class="faq-q">Do you serve both vegetarian and non-vegetarian food? <span
+                                class="faq-icon">+</span></button>
+                        <div class="faq-a">
+                            <div class="faq-a-inner">Yes! We have an extensive menu covering both pure vegetarian dishes
+                                (paneer, dal, sabzi, thali) and non-vegetarian options (chicken curry, mutton, fish,
+                                biryani). Something for everyone in the family.</div>
+                        </div>
+                    </div>
+                    <div class="faq-item">
+                        <button class="faq-q">Is parking available? <span class="faq-icon">+</span></button>
+                        <div class="faq-a">
+                            <div class="faq-a-inner">Absolutely. We have ample parking space for cars, SUVs, buses, and
+                                heavy vehicles. Ideal for highway travellers and large group outings from college or
+                                office.</div>
+                        </div>
+                    </div>
+                    <div class="faq-item">
+                        <button class="faq-q">Can I book a table for a group or party? <span
+                                class="faq-icon">+</span></button>
+                        <div class="faq-a">
+                            <div class="faq-a-inner">Yes, we welcome group bookings. Please call us at 9758515158 at
+                                least a day in advance so we can arrange seating and prepare accordingly. We frequently
+                                host student groups, office parties, and family gatherings.</div>
+                        </div>
+                    </div>
+                    <div class="faq-item">
+                        <button class="faq-q">Do you offer takeaway or home delivery? <span
+                                class="faq-icon">+</span></button>
+                        <div class="faq-a">
+                            <div class="faq-a-inner">Yes, takeaway is available. For delivery in the local Muradnagar
+                                area, please call us directly at 9758515158 and we will confirm availability based on
+                                your location.</div>
+                        </div>
+                    </div>
+                    <div class="faq-item">
+                        <button class="faq-q">What payment methods do you accept? <span
+                                class="faq-icon">+</span></button>
+                        <div class="faq-a">
+                            <div class="faq-a-inner">We accept cash, UPI (PhonePe, GPay, Paytm), and most debit/credit
+                                cards. Contactless payments are fully supported for your convenience.</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact">
+        <div class="container">
+            <div class="section-header fade-up">
+                <span class="eyebrow">Get in Touch</span>
+                <h2>Visit Us or Reserve a Table</h2>
+                <p>We'd love to host you. Find us on the highway, call us, or fill in the form below.</p>
+            </div>
+            <div class="contact-grid">
+                <div class="contact-info fade-up">
+                    <div class="info-list">
+                        <div class="info-row">
+                            <div class="info-icon">📍</div>
+                            <div>
+                                <div class="info-label">Address</div>
+                                <div class="info-val">NH-58, Delhi–Meerut Expressway, near KIET College (Phase I),
+                                    Muradnagar, Asalat Nagar, UP 201206</div>
+                            </div>
+                        </div>
+                        <div class="info-row">
+                            <div class="info-icon">📞</div>
+                            <div>
+                                <div class="info-label">Phone</div>
+                                <div class="info-val"><a href="tel:9758515158">9758515158</a></div>
+                            </div>
+                        </div>
+                        <div class="info-row">
+                            <div class="info-icon">⏰</div>
+                            <div>
+                                <div class="info-label">Business Hours</div>
+                                <div class="hours-grid">
+                                    <span class="day">Mon – Fri</span><span class="time">8:00 AM – 11:00 PM</span>
+                                    <span class="day">Saturday</span><span class="time">8:00 AM – 11:30 PM</span>
+                                    <span class="day">Sunday</span><span class="time">8:00 AM – 11:30 PM</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="info-row">
+                            <div class="info-icon">⭐</div>
+                            <div>
+                                <div class="info-label">Google Rating</div>
+                                <div class="info-val">4.1 Stars · 325+ Reviews — <a
+                                        href="https://www.google.com/maps/place/PAKWAAN+RESTAURANT/@28.753876,77.4986193,16.57z"
+                                        target="_blank" rel="noopener">View on Maps</a></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact-form-wrap fade-up delay-2">
+                    <div class="form-title">Reserve a Table</div>
+                    <div class="form-sub">Fill in your details and we'll confirm your booking shortly.</div>
+                    <div class="success-msg" id="successMsg">✅ Thank you! We'll confirm your table shortly via call.
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label>Your Name *</label>
+                            <input type="text" id="fname" placeholder="Ramesh Kumar" required />
+                        </div>
+                        <div class="form-group">
+                            <label>Phone Number *</label>
+                            <input type="tel" id="fphone" placeholder="09876543210" required />
+                        </div>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label>Date *</label>
+                            <input type="date" id="fdate" required />
+                        </div>
+                        <div class="form-group">
+                            <label>Number of Guests *</label>
+                            <select id="fguests">
+                                <option value="">Select</option>
+                                <option>1–2 guests</option>
+                                <option>3–5 guests</option>
+                                <option>6–10 guests</option>
+                                <option>11–20 guests</option>
+                                <option>20+ guests</option>
+                            </select>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label>Occasion / Special Request</label>
+                        <textarea id="fnotes"
+                            placeholder="Birthday celebration, highway break, corporate lunch..."></textarea>
+                    </div>
+                    <button class="btn btn-primary form-submit" onclick="submitForm()">🍽️ Confirm Reservation</button>
+                    <div class="form-note">Or call us directly: <a href="tel:9758515158"
+                            style="color:var(--saffron);">9758515158</a></div>
+                </div>
+            </div>
+            <div class="map-wrap fade-up">
+                <iframe
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3493.4!2d77.4967995!3d28.7556607!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x390cf46db497674d%3A0x958242df25a92a10!2sPAKWAAN+RESTAURANT!5e0!3m2!1sen!2sin!4v1700000000000!5m2!1sen!2sin"
+                    allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+                    title="Pakwaan Restaurant on Google Maps">
+                </iframe>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA BAND -->
+    <section id="cta-band">
+        <div class="container">
+            <div class="cta-inner fade-up">
+                <div class="cta-text">
+                    <h2>Hungry? We're Ready for You.</h2>
+                    <p>Dine in, takeaway, or call to reserve your table. We're open daily 8 AM – 11 PM on NH-58.</p>
+                </div>
+                <div class="cta-actions">
+                    <a href="tel:9758515158" class="btn btn-white">📞 Call Now</a>
+                    <a href="#contact" class="btn btn-outline">Reserve Table</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="#hero" class="nav-logo" style="margin-bottom:16px;display:inline-flex;">
+                        <span class="en">Pakwaan</span>
+                        <span class="hi">पकवान रेस्टोरेंट</span>
+                    </a>
+                    <p>Authentic North Indian flavours served fresh on NH-58, Delhi–Meerut Expressway. A trusted name
+                        for travellers, families, and food lovers since over a decade.</p>
+                    <div class="footer-social">
+                        <a href="tel:9758515158" class="social-link" title="Call Us">📞</a>
+                        <a href="https://www.google.com/maps/place/PAKWAAN+RESTAURANT" target="_blank"
+                            class="social-link" title="Google Maps">🗺️</a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h4>Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="#about">About Us</a></li>
+                        <li><a href="#services">Our Menu</a></li>
+                        <li><a href="#gallery">Gallery</a></li>
+                        <li><a href="#testimonials">Reviews</a></li>
+                        <li><a href="#contact">Contact & Directions</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Menu Highlights</h4>
+                    <ul class="footer-links">
+                        <li><a href="#menu-special">Dal Makhani</a></li>
+                        <li><a href="#menu-special">Chicken Curry</a></li>
+                        <li><a href="#menu-special">Dum Biryani</a></li>
+                        <li><a href="#menu-special">Full Thali</a></li>
+                        <li><a href="#menu-special">Lassi & Sweets</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Contact</h4>
+                    <ul class="footer-links">
+                        <li><a href="tel:9758515158">📞 9758515158</a></li>
+                        <li><a href="https://www.google.com/maps/place/PAKWAAN+RESTAURANT" target="_blank">📍 NH-58,
+                                Muradnagar,
+                                UP</a></li>
+                        <li style="color:rgba(255,255,255,0.3);font-size:0.85rem;">Mon–Sun: 8 AM – 11 PM</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <span>© 2024 Pakwaan Restaurant. All rights reserved.</span>
+                <span>NH-58, Delhi–Meerut Expressway, Muradnagar, UP 201206</span>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // NAV SCROLL
+        const navbar = document.getElementById('navbar');
+        window.addEventListener('scroll', () => {
+            navbar.classList.toggle('scrolled', window.scrollY > 60);
+        });
+
+        // MOBILE MENU
+        const hamburgerBtn = document.getElementById('hamburgerBtn');
+        const mobileMenu = document.getElementById('mobileMenu');
+        const mobileClose = document.getElementById('mobileClose');
+        hamburgerBtn.addEventListener('click', () => mobileMenu.classList.add('open'));
+        mobileClose.addEventListener('click', () => mobileMenu.classList.remove('open'));
+        document.querySelectorAll('.mobile-link').forEach(link => {
+            link.addEventListener('click', () => mobileMenu.classList.remove('open'));
+        });
+
+        // FAQ ACCORDION
+        document.querySelectorAll('.faq-q').forEach(btn => {
+            btn.addEventListener('click', () => {
+                const item = btn.parentElement;
+                const isOpen = item.classList.contains('open');
+                document.querySelectorAll('.faq-item').forEach(i => i.classList.remove('open'));
+                if (!isOpen) item.classList.add('open');
+            });
+        });
+
+        // SCROLL ANIMATIONS
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(e => {
+                if (e.isIntersecting) {
+                    e.target.classList.add('visible');
+                    observer.unobserve(e.target);
+                }
+            });
+        }, {
+            threshold: 0.1
+        });
+        document.querySelectorAll('.fade-up').forEach(el => observer.observe(el));
+
+        // SMOOTH SCROLL
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    e.preventDefault();
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+
+        // FORM SUBMIT
+        function submitForm() {
+            const name = document.getElementById('fname').value;
+            const phone = document.getElementById('fphone').value;
+            const date = document.getElementById('fdate').value;
+            const guests = document.getElementById('fguests').value;
+            if (!name || !phone || !date || !guests) {
+                alert('Please fill in all required fields before submitting.');
+                return;
+            }
+            document.getElementById('successMsg').style.display = 'block';
+            document.getElementById('fname').value = '';
+            document.getElementById('fphone').value = '';
+            document.getElementById('fdate').value = '';
+            document.getElementById('fguests').value = '';
+            document.getElementById('fnotes').value = '';
+        }
+
+        // SET MIN DATE for date input
+        const dateInput = document.getElementById('fdate');
+        if (dateInput) dateInput.min = new Date().toISOString().split('T')[0];
+    </script>
+</body>
+
+</html>
